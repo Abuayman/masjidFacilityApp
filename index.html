@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Facility Management</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <!-- SheetJS for Excel export -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <button class="toggle-btn" id="toggleSidebarBtn">☰</button>
+  <aside class="sidebar" id="sidebar">
+    <img class="img" src="assets/nipss_logo2.PNG" />
+    <h2>Facilities</h2>
+    <div id="menu"></div>
+  </aside>
+
+  <main class="main">
+    <h1 align="Center" style="margin-bottom:1%; color:#2c3e50">
+      Muslim Community Facility Management Platform
+    </h1>
+    <h3 align="Center" style="margin-bottom:1%; color:#DAA520">
+      Legacy Project By Muslim Participants of SEC-47, 2025
+    </h3>
+    <h4 align="Center" style="margin-bottom:2%; color:#27ae60">
+      Nipss Kuru, Plateau State, Nigeria
+    </h4>
+
+    <div class="header">
+      <h1 id="facilityTitle"><i class="fas fa-book"></i> Library</h1>
+      <h1 style="width:40%">.<marquee>بسم الله الر حمن الر حيم</marquee>.</h1>
+      <div class="actions">
+        <button class="btn add" id="addBtn"><i class="fas fa-plus"></i> Add</button>
+        <button class="btn save" id="saveBtn"><i class="fas fa-save"></i> Save</button>
+        <button class="btn print" id="printBtn"><i class="fas fa-print"></i> Print</button>
+        <button class="btn print" id="printAllBtn"><i class="fas fa-print"></i> Print All</button>
+        <button class="btn share" id="shareExcelBtn"><i class="fas fa-file-excel"></i> Share Excel</button>
+      </div>
+    </div>
+
+    <div class="search"><input id="searchInput" placeholder="Search items..." /></div>
+    <div class="card" id="contentCard"><div id="contentInner"></div></div>
+    <div class="copyright">© NIPSS Muslim Community. All Right Reserved.</div>
+  </main>
+
+ 
+  <!-- Salary Modal -->
+  <div id="salaryModal" class="modal">
+  <div class="modal-content">
+    <h3>Salary</h3>
+    <label>Name</label>
+    <input id="salaryName" type="text">
+
+    <label>Salary Due</label>
+    <input id="salaryDue" type="number">
+
+    <label>Fuel Cost</label>
+    <input id="fuelCost" type="number">
+
+    <label>Deduction</label>
+    <input id="deduction" type="number">
+
+    <div class="modal-actions">
+      <button id="saveSalaryBtn">Save</button>
+      <button class="cancelBtn">Cancel</button>
+    </div>
+  </div>
+</div>
+
+
+  <!-- Facility Modal -->
+  <div id="facilityModal" class="modal">
+  <div class="modal-content">
+    <h3>Facility</h3>
+    <label>Name</label>
+    <input id="facilityName" type="text">
+
+    <label>Quantity</label>
+    <input id="facilityQty" type="number">
+
+    <div class="modal-actions">
+      <button id="saveFacilityBtn">Save</button>
+      <button class="cancelBtn">Cancel</button>
+    </div>
+  </div>
+</div>
+
+
+  <!-- Duty Roster Modal -->
+  <div id="dutyModal" class="modal">
+  <div class="modal-content">
+    <h3>Duty Roster</h3>
+    <label>Name</label>
+    <input id="dutyName" type="text">
+
+    <label>Role</label>
+    <input id="dutyRole" type="text">
+
+    <label>Working Day</label>
+    <input id="dutyDay" type="text">
+
+    <label>Time In</label>
+    <input id="dutyTimeIn" type="time">
+
+    <label>Time Out</label>
+    <input id="dutyTimeOut" type="time">
+
+    <label>Phone</label>
+    <input id="dutyPhone" type="text">
+
+    <div class="modal-actions">
+      <button id="saveDutyBtn">Save</button>
+      <button class="cancelBtn">Cancel</button>
+    </div>
+  </div>
+</div>
+
+
+<!-- Gallery Modal -->
+ <div id="galleryModal" class="modal">
+  <div class="modal-content">
+    <h3>Gallery</h3>
+    <label>Title</label>
+    <input id="galleryTitle" type="text">
+
+    <label>Upload Image</label>
+<input id="galleryImage" type="file" accept="image/*">
+
+    <div class="modal-actions">
+      <button id="saveGalleryBtn">Save</button>
+      <button class="cancelBtn">Cancel</button>
+    </div>
+  </div>
+</div>
+
+
+  <!-- Custom JS -->
+  <script src="script.js"></script>
+</body>
+</html>
